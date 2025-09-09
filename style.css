@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+}
+.lists {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+  padding: 40px 0;
+}
+.itlive {
+  font-size: 200px;
+  font-weight: bold; 
+}
+
+
+.list {
+  font-size: 20px;
+  text-transform: uppercase;
+}
+
+.image {
+  background: #000;
+  width: 200px;
+  height: 200px;
+  transition: 1s;
+}
+
+.image:hover {
+  background: red;
+  border-radius: 50% 0 50% 0;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 100px; 
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 300px;
+  text-align: center;
+}
+
+.desc {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.cards2 {
+  margin-top: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.card2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.card2.reverse {
+  flex-direction: row-reverse;
+}
+
+.desc2 {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+}
+footer{
+    background: #000;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
